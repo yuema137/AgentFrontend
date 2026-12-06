@@ -1,7 +1,7 @@
 {
   "lang": "zh-CN",
   "title": "根据读者的任务使用对应模块",
-  "description": "先明确读者和问题。面向人的入门说明使用 human-readme-zh，智能体执行说明使用 agent-docs-zh，HTML 页面和仪表盘使用 human-interface-zh。最后站在读者角度检查结果。三个模块按需使用，不是必须依次执行的步骤。",
+  "description": "先明确读者和问题。面向人的入门说明使用 human-readme-zh，agent 执行说明使用 agent-docs-zh，HTML 页面和仪表盘使用 human-interface-zh。最后站在读者角度检查结果。三个模块按需使用，不是必须依次执行的步骤。",
   "reader_title": "谁来读？",
   "reader_body": "先明确读者的问题和下一步要做什么。",
   "modules": [
@@ -14,7 +14,7 @@
       ]
     },
     {
-      "title": "智能体执行说明",
+      "title": "agent 执行说明",
       "skill": "agent-docs-zh",
       "lines": [
         "明确输入与输出",
