@@ -1,0 +1,35 @@
+{
+  "lang": "en",
+  "title": "Choose guidance by the reader’s task",
+  "description": "Start with the reader and their question. Apply human-readme for a human introduction, agent-docs for an agent handoff, or human-interface for HTML and dashboards. Check the result from the reader’s perspective. The modules are alternatives, not sequential dependencies.",
+  "reader_title": "Who is reading?",
+  "reader_body": "Start with their question and next action.",
+  "modules": [
+    {
+      "title": "Human entry",
+      "skill": "human-readme",
+      "lines": [
+        "Purpose and example",
+        "A useful next step"
+      ]
+    },
+    {
+      "title": "Agent handoff",
+      "skill": "agent-docs",
+      "lines": [
+        "Inputs, outputs",
+        "Constraints, checks"
+      ]
+    },
+    {
+      "title": "Human interface",
+      "skill": "human-interface",
+      "lines": [
+        "Content and status",
+        "Usable interactions"
+      ]
+    }
+  ],
+  "check_title": "Read it as the reader",
+  "check_body": "Can they understand, act, and check the result?"
+}
