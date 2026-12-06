@@ -1,0 +1,4 @@
+interface:
+  display_name: "面向人的 README"
+  short_description: "说明项目用途、基本思路和具体例子，让新读者找到有用的下一步"
+  default_prompt: "用 $human-readme-zh 修改这份 README，帮助新读者理解项目并开始使用。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Human Interface"
+  short_description: "Build clear human HTML views and meaningful dashboards"
+  default_prompt: "Use $human-interface to improve this artifact for its intended reader."

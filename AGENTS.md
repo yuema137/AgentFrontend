@@ -1,0 +1,9 @@
+# AgentFrontend working contract
+
+Maintain human READMEs in English (`README.md`) and natural Simplified Chinese (`README.zh-CN.md`), with visible language links. Maintain three logical modules, each with independent English and `-zh` skill folders, matching metadata names, language-appropriate instructions, examples, and UI metadata. Neither language edition may depend on the other. Both README editions are explicitly human-facing. Keep code identifiers, Git metadata, and secondary evidence notes in English unless requested otherwise. These bilingual requirements supersede the previous English-only rule. Use precise professional terminology, explain unfamiliar terms when needed, and avoid invented jargon, awkward literal translation, and dialect. Treat README files at every depth as human entry points, other Markdown as agent-oriented reference, and rendered HTML as human-facing. Explicit audience declarations override these defaults; human manuals and contribution guides remain human-facing.
+
+Keep each skill independently usable after copying only its folder. No installed skill, external service, framework, or configuration may be required. Catalog descriptions should route requests without a user questionnaire. Reuse project context and choose sensible defaults; ask only for blocking facts.
+
+Keep human entry content concise and explanatory. Keep agent contracts exact without duplicating implementation. Preserve meaning, uncertainty, scope, rights, state authority, and a single maintained source for changing facts. Templates are optional small examples the agent adapts, not forms for users.
+
+Validate changed skill metadata, local resource links, and realistic behavior proportional to the change. Report checks actually performed and unresolved limits. Do not publish, push, or claim external validation without authorization and evidence.

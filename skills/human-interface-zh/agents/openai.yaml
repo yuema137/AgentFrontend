@@ -1,0 +1,4 @@
+interface:
+  display_name: "面向人的界面"
+  short_description: "组织 HTML 页面和仪表盘，让读者看懂信息、状态并顺利完成操作"
+  default_prompt: "用 $human-interface-zh 改进这个页面，让读者理解内容和状态并找到下一步。"

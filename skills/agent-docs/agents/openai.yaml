@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Docs"
+  short_description: "Write exact execution contracts without excess procedure"
+  default_prompt: "Use $agent-docs to improve this artifact for its intended reader."

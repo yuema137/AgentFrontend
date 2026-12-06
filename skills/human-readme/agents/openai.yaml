@@ -1,0 +1,4 @@
+interface:
+  display_name: "Human README"
+  short_description: "Explain projects for newcomers with useful next steps"
+  default_prompt: "Use $human-readme to improve this artifact for its intended reader."
