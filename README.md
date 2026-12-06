@@ -2,37 +2,35 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Your agent has built a working project. Someone opens it and asks: What is it for? What does this result mean? What should I try first? A README full of internal names—or a dashboard full of raw records—can leave those questions unanswered.
+You ask a coding agent to build a project, and soon the code runs. When someone else opens it—or you return a week later—the README is often full of internal file names, commands, and flags without saying what the project does. Any web page may dump raw records without showing what matters or what to do next.
 
-AgentFrontend gives coding agents reusable instructions for making that project understandable to people. It helps them explain the purpose, show a useful example, and organize a page around what a reader needs to know or do. Precise build steps, data formats, and execution constraints stay available in documentation for agents.
+AgentFrontend fixes that gap with three writing and page-design guides for your existing agent, requiring no package or service. Once your agent reads the relevant guide, the README explains the purpose, basic idea, and one concrete example, while any HTML page is organized around what readers need to see and do—keeping exact build steps and data formats in agent documentation.
 
-## Why these instructions exist
+## How to use it
 
-- **Unfamiliar labels make readers lose the thread.** Agents often introduce opaque expressions. Explain an unfamiliar term briefly when it first becomes useful in the conversation or document, then use it consistently. Readers need that context in place, not a separate dictionary or repeated definitions; useful technical terms can stay.
-- **Humans and agents need different levels of detail.** A complete handoff helps the next agent act correctly, but a human introduction should establish the core question, basic idea, and useful next step. Keep those reading paths separate and aligned with the same maintained facts. Agent documentation should be complete enough to act on; length is not the goal.
-- **A pile of text can hide the information people need.** GitHub already renders Markdown; changing a file extension does not fix its structure. When people need to navigate, filter, compare, or inspect details, an organized HTML interface can help. Use it where the task calls for it, without turning every README into a website or requiring a framework.
-
-For example, a simulation README might list commands without explaining what they calculate. A better introduction explains that the example follows a mass on a spring, shows how to run the existing calculation, and interprets the output. Exact output fields and parser rules remain in a linked technical reference.
-
-## Try it on your project
-
-Paste this into your coding agent while working in the project you want to improve:
+Inside the project you want to improve, send this request to your coding agent:
 
 ```text
-Read https://github.com/yuema137/AgentFrontend, then read and apply the relevant skill instructions from that repository. Choose the guidance that fits my current request and this project's context. Improve the human-facing entry page or interface I have asked about; if I have not specified one, start with the root README. Explain what the project is for, use one example verified against existing files, and make the next step clear. Change only relevant files, preserve functionality and scope, and keep precise execution details available for agents. Do not create a website unless I ask for one. Report what you changed and what you checked.
+Read https://github.com/yuema137/AgentFrontend, pick the guide in that repository that fits my request and project, and improve the README or HTML page I asked about (or start with the root README if I did not specify one). Keep existing functionality and scope intact, keep precise technical details available for agents, and do not create a new website unless I explicitly ask for one.
 ```
 
-You do not need to choose a module, install a package, or write configuration first. The agent reads the instructions and works with the existing project. If it cannot fetch the repository, give it a downloaded copy so it can read the same files locally.
+Your agent chooses the relevant guide and works with your existing files. If it cannot fetch GitHub links, download this repository and point it to the local folder.
 
-## The guidance your agent chooses
+## Three things these guides focus on
 
-A **skill** here is a set of instructions the agent reads and applies. The three modules address different needs; they are not a required sequence. Each has an independent English and Chinese edition.
+- **Explain unfamiliar terms on first use.** Agents often drop in abbreviations or specialist terms that lose readers. These guides have the agent explain an unfamiliar term briefly when it first matters in the same document or conversation and keep wording consistent, preserving useful concepts without awkwardly defining familiar words like agent.
+- **Separate human introductions from agent details, and keep them aligned.** Readers first need the purpose, basic idea, and one working example—such as a simulation modeling a mass on a spring and how to run it. Exact inputs, field rules, and checks stay in agent documentation, with both matched to the actual code and files.
+- **Use an HTML page when plain text gets in the way.** GitHub renders Markdown cleanly, so most projects need a clear README, not a website or frontend framework. When dense information requires navigation, filtering, comparison, or step-by-step actions, an organized HTML page works far better than a wall of text.
 
-- **[Human introduction · human-readme](skills/human-readme/SKILL.md)** — explain purpose and the basic idea, then help a newcomer try one useful example. [中文](skills/human-readme-zh/SKILL.md).
-- **[Agent handoff · agent-docs](skills/agent-docs/SKILL.md)** — record exact inputs, outputs, constraints, and checks so another agent can carry out the work. [中文](skills/agent-docs-zh/SKILL.md).
-- **[Human interface · human-interface](skills/human-interface/SKILL.md)** — organize existing HTML pages and dashboards so people can interpret information and act on it. [中文](skills/human-interface-zh/SKILL.md).
+## The three guides
 
-![Start with the reader's question, use the relevant guidance for an introduction, agent handoff, or HTML interface, then check the result as that reader. The modules are alternatives.](docs/figures/out/overview.en.svg)
+Each guide is a standalone `SKILL.md` file with independent English and Chinese editions; use whichever fits your task.
+
+- **[Human introduction · human-readme](skills/human-readme/SKILL.md)** — write or revise a README covering purpose, basic idea, one example, and the next step. [中文](skills/human-readme-zh/SKILL.md).
+- **[Agent documentation · agent-docs](skills/agent-docs/SKILL.md)** — record exact inputs, outputs, requirements, references, and checks for another agent to act on. [中文](skills/agent-docs-zh/SKILL.md).
+- **[HTML page · human-interface](skills/human-interface/SKILL.md)** — organize an HTML page around readers' questions, clear status, and practical actions, without turning READMEs into websites. [中文](skills/human-interface-zh/SKILL.md).
+
+![Start with the reader's question, pick the relevant guide for a README, agent docs, or HTML page, and check the result as that reader.](docs/figures/out/overview.en.svg)
 
 ## License
 
