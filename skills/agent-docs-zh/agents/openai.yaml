@@ -1,4 +1,4 @@
 interface:
-  display_name: "智能体执行文档"
-  short_description: "写清输入、输出、约束和检查方法，让接手的智能体准确执行任务"
+  display_name: "agent 执行文档"
+  short_description: "写清输入、输出、约束和检查方法，让接手的 agent 准确执行任务"
   default_prompt: "用 $agent-docs-zh 改进这份执行文档，明确依据、约束和成功检查。"
