@@ -34,4 +34,4 @@ agent 会自行选用合适的指南，并直接结合项目现有文件进行�
 
 ## 许可
 
-[MIT](LICENSE)。
+[MITNC-1.0](LICENSE)。
