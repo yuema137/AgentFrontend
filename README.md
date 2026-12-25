@@ -34,4 +34,4 @@ Each guide is a standalone `SKILL.md` file with independent English and Chinese 
 
 ## License
 
-[MIT](LICENSE).
+[MITNC-1.0](LICENSE).
